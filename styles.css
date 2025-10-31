@@ -1,0 +1,260 @@
+body,
+h1,
+h2,
+h3,
+p,
+ul,
+li {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+    color: #222;
+    line-height: 1.6;
+    min-height: 100% !important;
+    background-color: white !important;
+}
+
+
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 24px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+}
+
+
+.button {
+    display: inline-block;
+    padding: 10px 24px;
+    background: #0078d7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: red;
+
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.addBtn {
+    background-color: red;
+    color: white;
+    border-radius: 25px !important;
+}
+
+.button:hover {
+    background: #005fa3;
+}
+
+.TrfButt {
+    text-decoration: none;
+    color: red;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+:hover.TrfButt {
+    color: darkred;
+    transition: all 0.5s;
+    transform: scale(1.1);
+}
+
+
+.accordion-header {
+    background-color: red;
+    color: darkred;
+    padding: 15px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 1s ease;
+    display: flex;
+    justify-content: center;
+}
+
+.accordion-header:hover {
+    color: red;
+    background-color: darkred;
+    transform: scale(1.1);
+    transition: all 0.5s;
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0);
+    transition: max-height 0.5s ease, padding 0.3s ease;
+    padding: 0px 15px;
+}
+
+.fa-burger {
+    font-size: 50px;
+    color: darkred;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.fa-burger:hover {
+    transform: scale(1.1);
+    transition: all 0.5s;
+}
+
+.card-body {
+    background-color: rgba(255, 0, 0, 0.185);
+    border-radius: 25px;
+
+}
+
+.card-img-top {
+
+    border-radius: 25px;
+}
+
+#all {
+    color: red;
+    background-color: darkred;
+}
+
+.btns {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1%;
+    
+
+}
+
+.name {
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.subject {
+    color: darkred;
+    font-family: fantasy;
+}
+
+#cont {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 50px;
+}
+
+.checkbox {
+    display: flex;
+    gap: 25px;
+}
+
+.card {
+    background-color: darkred !important;
+    border: solid black 2px !important;
+    border-radius: 25px !important;
+}
+
+.card-title {
+    color: white !important;
+}
+
+.card-text {
+    color: white;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    transition: 0.6s;
+}
+
+.addBtn:hover {
+    background-color: white;
+    color: darkred;
+    transition: 0.6s;
+}
+
+.filter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    width: 50%;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: red;
+    color: white;
+    border-radius: 25px !important;
+}
+
+button:hover {
+    color: red;
+    background-color: white;
+    transition: 0.5s;
+}
+#form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+    background-color: darkred;
+    width: 50%;
+    margin: auto;
+    padding: 20px;
+    border: solid black 2px;
+    border-radius: 25px;
+    box-shadow: 5px 5px;
+    margin-top: 5%;
+    margin-bottom:23% ;
+}
+.input{
+    width: 50%;
+    margin: auto;
+    background-color: red;
+    color: white;
+}
+.logbut{
+    background-color: darkred;
+    color: white;
+}
+footer{
+    background-color: red;
+    color: white;
+    border: solid black 2px;
+    box-shadow: 0px 0px 20px 0px;
+    padding: 20px;
+    
+}
+#cont{
+    min-height: 70vh;
+}
+#mn{
+    padding: 50px;
+}
